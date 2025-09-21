@@ -1,0 +1,176 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Dot Net Projects\\JWTAuthentication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{14572EE4-AC17-4649-B8FD-D1A57A2C3349}|JWTAuthentication\\JWTAuthentication.csproj|d:\\dot net projects\\jwtauthentication\\jwtauthentication\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14572EE4-AC17-4649-B8FD-D1A57A2C3349}|JWTAuthentication\\JWTAuthentication.csproj|solutionrelative:jwtauthentication\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14572EE4-AC17-4649-B8FD-D1A57A2C3349}|JWTAuthentication\\JWTAuthentication.csproj|d:\\dot net projects\\jwtauthentication\\jwtauthentication\\models\\userlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14572EE4-AC17-4649-B8FD-D1A57A2C3349}|JWTAuthentication\\JWTAuthentication.csproj|solutionrelative:jwtauthentication\\models\\userlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14572EE4-AC17-4649-B8FD-D1A57A2C3349}|JWTAuthentication\\JWTAuthentication.csproj|d:\\dot net projects\\jwtauthentication\\jwtauthentication\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14572EE4-AC17-4649-B8FD-D1A57A2C3349}|JWTAuthentication\\JWTAuthentication.csproj|solutionrelative:jwtauthentication\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14572EE4-AC17-4649-B8FD-D1A57A2C3349}|JWTAuthentication\\JWTAuthentication.csproj|d:\\dot net projects\\jwtauthentication\\jwtauthentication\\models\\userconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14572EE4-AC17-4649-B8FD-D1A57A2C3349}|JWTAuthentication\\JWTAuthentication.csproj|solutionrelative:jwtauthentication\\models\\userconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14572EE4-AC17-4649-B8FD-D1A57A2C3349}|JWTAuthentication\\JWTAuthentication.csproj|d:\\dot net projects\\jwtauthentication\\jwtauthentication\\models\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14572EE4-AC17-4649-B8FD-D1A57A2C3349}|JWTAuthentication\\JWTAuthentication.csproj|solutionrelative:jwtauthentication\\models\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14572EE4-AC17-4649-B8FD-D1A57A2C3349}|JWTAuthentication\\JWTAuthentication.csproj|d:\\dot net projects\\jwtauthentication\\jwtauthentication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14572EE4-AC17-4649-B8FD-D1A57A2C3349}|JWTAuthentication\\JWTAuthentication.csproj|solutionrelative:jwtauthentication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14572EE4-AC17-4649-B8FD-D1A57A2C3349}|JWTAuthentication\\JWTAuthentication.csproj|d:\\dot net projects\\jwtauthentication\\jwtauthentication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{14572EE4-AC17-4649-B8FD-D1A57A2C3349}|JWTAuthentication\\JWTAuthentication.csproj|solutionrelative:jwtauthentication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14572EE4-AC17-4649-B8FD-D1A57A2C3349}|JWTAuthentication\\JWTAuthentication.csproj|d:\\dot net projects\\jwtauthentication\\jwtauthentication\\jwtauthentication.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{14572EE4-AC17-4649-B8FD-D1A57A2C3349}|JWTAuthentication\\JWTAuthentication.csproj|solutionrelative:jwtauthentication\\jwtauthentication.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14572EE4-AC17-4649-B8FD-D1A57A2C3349}|JWTAuthentication\\JWTAuthentication.csproj|d:\\dot net projects\\jwtauthentication\\jwtauthentication\\jwtauthentication.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{14572EE4-AC17-4649-B8FD-D1A57A2C3349}|JWTAuthentication\\JWTAuthentication.csproj|solutionrelative:jwtauthentication\\jwtauthentication.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\Dot Net Projects\\JWTAuthentication\\JWTAuthentication\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "JWTAuthentication\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\Dot Net Projects\\JWTAuthentication\\JWTAuthentication\\Controllers\\UserController.cs",
+              "RelativeToolTip": "JWTAuthentication\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T03:17:22.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "D:\\Dot Net Projects\\JWTAuthentication\\JWTAuthentication\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "JWTAuthentication\\Controllers\\LoginController.cs",
+              "ToolTip": "D:\\Dot Net Projects\\JWTAuthentication\\JWTAuthentication\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "JWTAuthentication\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAlwCUAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T03:15:24.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserConstants.cs",
+              "DocumentMoniker": "D:\\Dot Net Projects\\JWTAuthentication\\JWTAuthentication\\Models\\UserConstants.cs",
+              "RelativeDocumentMoniker": "JWTAuthentication\\Models\\UserConstants.cs",
+              "ToolTip": "D:\\Dot Net Projects\\JWTAuthentication\\JWTAuthentication\\Models\\UserConstants.cs",
+              "RelativeToolTip": "JWTAuthentication\\Models\\UserConstants.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T03:13:30.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserLogin.cs",
+              "DocumentMoniker": "D:\\Dot Net Projects\\JWTAuthentication\\JWTAuthentication\\Models\\UserLogin.cs",
+              "RelativeDocumentMoniker": "JWTAuthentication\\Models\\UserLogin.cs",
+              "ToolTip": "D:\\Dot Net Projects\\JWTAuthentication\\JWTAuthentication\\Models\\UserLogin.cs",
+              "RelativeToolTip": "JWTAuthentication\\Models\\UserLogin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T03:13:07.338Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserModel.cs",
+              "DocumentMoniker": "D:\\Dot Net Projects\\JWTAuthentication\\JWTAuthentication\\Models\\UserModel.cs",
+              "RelativeDocumentMoniker": "JWTAuthentication\\Models\\UserModel.cs",
+              "ToolTip": "D:\\Dot Net Projects\\JWTAuthentication\\JWTAuthentication\\Models\\UserModel.cs",
+              "RelativeToolTip": "JWTAuthentication\\Models\\UserModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T03:10:38.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Dot Net Projects\\JWTAuthentication\\JWTAuthentication\\Program.cs",
+              "RelativeDocumentMoniker": "JWTAuthentication\\Program.cs",
+              "ToolTip": "D:\\Dot Net Projects\\JWTAuthentication\\JWTAuthentication\\Program.cs",
+              "RelativeToolTip": "JWTAuthentication\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T03:04:37.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Dot Net Projects\\JWTAuthentication\\JWTAuthentication\\appsettings.json",
+              "RelativeDocumentMoniker": "JWTAuthentication\\appsettings.json",
+              "ToolTip": "D:\\Dot Net Projects\\JWTAuthentication\\JWTAuthentication\\appsettings.json",
+              "RelativeToolTip": "JWTAuthentication\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-21T03:01:41.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "JWTAuthentication",
+              "DocumentMoniker": "D:\\Dot Net Projects\\JWTAuthentication\\JWTAuthentication\\JWTAuthentication.csproj",
+              "RelativeDocumentMoniker": "JWTAuthentication\\JWTAuthentication.csproj",
+              "ToolTip": "D:\\Dot Net Projects\\JWTAuthentication\\JWTAuthentication\\JWTAuthentication.csproj",
+              "RelativeToolTip": "JWTAuthentication\\JWTAuthentication.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-21T02:58:22.662Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "JWTAuthentication",
+              "DocumentMoniker": "D:\\Dot Net Projects\\JWTAuthentication\\JWTAuthentication\\JWTAuthentication.csproj",
+              "RelativeDocumentMoniker": "JWTAuthentication\\JWTAuthentication.csproj",
+              "ToolTip": "D:\\Dot Net Projects\\JWTAuthentication\\JWTAuthentication\\JWTAuthentication.csproj",
+              "RelativeToolTip": "JWTAuthentication\\JWTAuthentication.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-21T02:57:40.579Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

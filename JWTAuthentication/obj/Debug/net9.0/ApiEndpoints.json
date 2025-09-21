@@ -1,0 +1,28 @@
+[
+  {
+    "ContainingType": "JWTAuthentication.Controllers.LoginController",
+    "Method": "Login",
+    "RelativePath": "api/Login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userLogin",
+        "Type": "JWTAuthentication.Models.UserLogin",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "JWTLoginAuthenticationAuthorization.Controllers.UserController",
+    "Method": "AdminEndPoint",
+    "RelativePath": "api/User/Admins",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
